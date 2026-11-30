@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Ilustración de un tractor, uso del gasóleo B agrícola"><title>Ilustración de un tractor, uso del gasóleo B agrícola</title>
+<defs>
+  <linearGradient id="tankShade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset=".55" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="1" stop-color="#9AA9B9" stop-opacity=".35"/>
+  </linearGradient>
+  <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#E3EEF8"/>
+    <stop offset="1" stop-color="#F1F7FC"/>
+  </linearGradient>
+</defs>
+  <rect width="800" height="500" fill="url(#skyG)"/>
+  <circle cx="650" cy="110" r="50" fill="#FFE6A3"/>
+  <path d="M0 300 C 200 250, 500 280, 800 240 V 500 H 0 Z" fill="#CFE8DC"/>
+  <path d="M-40 500 L 300 300" stroke="#BFE6D6" stroke-width="16"/><path d="M70 500 L 340 300" stroke="#BFE6D6" stroke-width="16"/><path d="M180 500 L 380 300" stroke="#BFE6D6" stroke-width="16"/><path d="M290 500 L 420 300" stroke="#BFE6D6" stroke-width="16"/><path d="M400 500 L 460 300" stroke="#BFE6D6" stroke-width="16"/><path d="M510 500 L 500 300" stroke="#BFE6D6" stroke-width="16"/><path d="M620 500 L 540 300" stroke="#BFE6D6" stroke-width="16"/><path d="M730 500 L 580 300" stroke="#BFE6D6" stroke-width="16"/><path d="M840 500 L 620 300" stroke="#BFE6D6" stroke-width="16"/>
+  <path d="M0 300 C 200 250, 500 280, 800 240" stroke="#9FD3BC" stroke-width="4" fill="none"/>
+  <g transform="translate(250 240)">
+    <ellipse cx="160" cy="205" rx="190" ry="10" fill="#0B243E" opacity=".15"/>
+    <rect x="60" y="90" width="210" height="60" rx="10" fill="#009B65"/>
+    <path d="M150 90 V 20 h90 q12 0 14 12 l10 58 z" fill="#009B65"/>
+    <path d="M162 32 h70 l8 50 h-78 z" fill="#E3EEF8"/>
+    <rect x="40" y="70" width="14" height="40" rx="4" fill="#263445"/>
+    <rect x="44" y="40" width="6" height="34" fill="#263445"/>
+    <circle cx="250" cy="150" r="56" fill="#263445"/><circle cx="250" cy="150" r="28" fill="#F2C14E"/><circle cx="250" cy="150" r="9" fill="#263445"/>
+    <circle cx="90" cy="168" r="36" fill="#263445"/><circle cx="90" cy="168" r="17" fill="#F2C14E"/><circle cx="90" cy="168" r="6" fill="#263445"/>
+  </g>
+</svg>

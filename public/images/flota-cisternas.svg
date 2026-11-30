@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" role="img" aria-label="Ilustración de camiones cisterna de distinta capacidad de la flota"><title>Ilustración de camiones cisterna de distinta capacidad de la flota</title>
+<defs>
+  <linearGradient id="tankShade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset=".55" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="1" stop-color="#9AA9B9" stop-opacity=".35"/>
+  </linearGradient>
+  <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#E3EEF8"/>
+    <stop offset="1" stop-color="#F1F7FC"/>
+  </linearGradient>
+</defs>
+  <rect width="1000" height="520" fill="url(#skyG)"/>
+  
+  <path d="M0 340 C 180 250, 350 300, 500 270 S 820 220, 1000 280 V 520 H 0 Z" fill="#D6E5F3"/>
+  <path d="M0 370 C 250 320, 450 380, 700 340 S 900 330, 1000 350 V 520 H 0 Z" fill="#C9DCEE"/>
+  
+  <rect x="0" y="420" width="1000" height="70" fill="#2E3D4F"/>
+  <rect x="0" y="420" width="1000" height="4" fill="#4A5869"/>
+  <rect x="20" y="453" width="60" height="5" rx="2.5" fill="#E8EEF4" opacity=".8"/><rect x="140" y="453" width="60" height="5" rx="2.5" fill="#E8EEF4" opacity=".8"/><rect x="260" y="453" width="60" height="5" rx="2.5" fill="#E8EEF4" opacity=".8"/><rect x="380" y="453" width="60" height="5" rx="2.5" fill="#E8EEF4" opacity=".8"/><rect x="500" y="453" width="60" height="5" rx="2.5" fill="#E8EEF4" opacity=".8"/><rect x="620" y="453" width="60" height="5" rx="2.5" fill="#E8EEF4" opacity=".8"/><rect x="740" y="453" width="60" height="5" rx="2.5" fill="#E8EEF4" opacity=".8"/><rect x="860" y="453" width="60" height="5" rx="2.5" fill="#E8EEF4" opacity=".8"/><rect x="980" y="453" width="60" height="5" rx="2.5" fill="#E8EEF4" opacity=".8"/>
+  
+<g transform="translate(40 230) scale(0.62)">
+  <ellipse cx="290" cy="212" rx="285" ry="10" fill="#0B243E" opacity=".18"/>
+  <!-- chasis -->
+  <rect x="20" y="150" width="500" height="18" rx="4" fill="#263445"/>
+  <!-- cisterna -->
+  <rect x="20" y="40" width="370" height="112" rx="56" fill="#FFFFFF"/>
+  <rect x="20" y="40" width="370" height="112" rx="56" fill="url(#tankShade)"/>
+  <rect x="20" y="104" width="370" height="16" fill="#1767A5"/>
+  <rect x="20" y="120" width="370" height="5" fill="#009B65"/>
+  <rect x="70" y="30" width="60" height="12" rx="3" fill="#9AA9B9"/>
+  <rect x="220" y="30" width="60" height="12" rx="3" fill="#9AA9B9"/>
+  <rect x="40" y="26" width="330" height="5" rx="2.5" fill="#C9D3DE"/>
+  <text x="205" y="86" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="30" letter-spacing="1" fill="#12365B">COMBUSTIBLES FIEL</text>
+  <!-- armario trasero / contador -->
+  <rect x="300" y="128" width="70" height="26" rx="3" fill="#C9D3DE"/>
+  <circle cx="318" cy="141" r="7" fill="#FFFFFF" stroke="#12365B" stroke-width="2"/>
+  <rect x="332" y="135" width="30" height="4" rx="2" fill="#12365B"/>
+  <rect x="332" y="143" width="22" height="4" rx="2" fill="#12365B"/>
+  <!-- cabina -->
+  <path d="M402 60 h70 q14 0 22 12 l26 40 q6 9 6 20 v36 h-124 z" fill="#12365B"/>
+  <path d="M418 72 h50 q8 0 12 7 l20 32 h-82 z" fill="#E3EEF8" opacity=".95"/>
+  <path d="M424 76 l18 0 l-12 31 h-6 z" fill="#FFFFFF" opacity=".5"/>
+  <rect x="402" y="128" width="124" height="6" fill="#1767A5"/>
+  <rect x="512" y="140" width="16" height="10" rx="3" fill="#FFE6A3"/>
+  <rect x="460" y="118" width="16" height="4" rx="2" fill="#E3EEF8"/>
+  <!-- ruedas -->
+  
+  <circle cx="80" cy="176" r="28" fill="#263445"/>
+  <circle cx="80" cy="176" r="14" fill="#C9D3DE"/>
+  <circle cx="80" cy="176" r="5" fill="#263445"/>
+  <circle cx="150" cy="176" r="28" fill="#263445"/>
+  <circle cx="150" cy="176" r="14" fill="#C9D3DE"/>
+  <circle cx="150" cy="176" r="5" fill="#263445"/>
+  <circle cx="330" cy="176" r="28" fill="#263445"/>
+  <circle cx="330" cy="176" r="14" fill="#C9D3DE"/>
+  <circle cx="330" cy="176" r="5" fill="#263445"/>
+  <circle cx="470" cy="176" r="28" fill="#263445"/>
+  <circle cx="470" cy="176" r="14" fill="#C9D3DE"/>
+  <circle cx="470" cy="176" r="5" fill="#263445"/>
+</g>
+  
+<g transform="translate(410 150) scale(1)">
+  <ellipse cx="290" cy="212" rx="285" ry="10" fill="#0B243E" opacity=".18"/>
+  <!-- chasis -->
+  <rect x="20" y="150" width="500" height="18" rx="4" fill="#263445"/>
+  <!-- cisterna -->
+  <rect x="20" y="40" width="370" height="112" rx="56" fill="#FFFFFF"/>
+  <rect x="20" y="40" width="370" height="112" rx="56" fill="url(#tankShade)"/>
+  <rect x="20" y="104" width="370" height="16" fill="#1767A5"/>
+  <rect x="20" y="120" width="370" height="5" fill="#009B65"/>
+  <rect x="70" y="30" width="60" height="12" rx="3" fill="#9AA9B9"/>
+  <rect x="220" y="30" width="60" height="12" rx="3" fill="#9AA9B9"/>
+  <rect x="40" y="26" width="330" height="5" rx="2.5" fill="#C9D3DE"/>
+  <text x="205" y="86" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="30" letter-spacing="1" fill="#12365B">COMBUSTIBLES FIEL</text>
+  <!-- armario trasero / contador -->
+  <rect x="300" y="128" width="70" height="26" rx="3" fill="#C9D3DE"/>
+  <circle cx="318" cy="141" r="7" fill="#FFFFFF" stroke="#12365B" stroke-width="2"/>
+  <rect x="332" y="135" width="30" height="4" rx="2" fill="#12365B"/>
+  <rect x="332" y="143" width="22" height="4" rx="2" fill="#12365B"/>
+  <!-- cabina -->
+  <path d="M402 60 h70 q14 0 22 12 l26 40 q6 9 6 20 v36 h-124 z" fill="#12365B"/>
+  <path d="M418 72 h50 q8 0 12 7 l20 32 h-82 z" fill="#E3EEF8" opacity=".95"/>
+  <path d="M424 76 l18 0 l-12 31 h-6 z" fill="#FFFFFF" opacity=".5"/>
+  <rect x="402" y="128" width="124" height="6" fill="#1767A5"/>
+  <rect x="512" y="140" width="16" height="10" rx="3" fill="#FFE6A3"/>
+  <rect x="460" y="118" width="16" height="4" rx="2" fill="#E3EEF8"/>
+  <!-- ruedas -->
+  
+  <circle cx="80" cy="176" r="28" fill="#263445"/>
+  <circle cx="80" cy="176" r="14" fill="#C9D3DE"/>
+  <circle cx="80" cy="176" r="5" fill="#263445"/>
+  <circle cx="150" cy="176" r="28" fill="#263445"/>
+  <circle cx="150" cy="176" r="14" fill="#C9D3DE"/>
+  <circle cx="150" cy="176" r="5" fill="#263445"/>
+  <circle cx="330" cy="176" r="28" fill="#263445"/>
+  <circle cx="330" cy="176" r="14" fill="#C9D3DE"/>
+  <circle cx="330" cy="176" r="5" fill="#263445"/>
+  <circle cx="470" cy="176" r="28" fill="#263445"/>
+  <circle cx="470" cy="176" r="14" fill="#C9D3DE"/>
+  <circle cx="470" cy="176" r="5" fill="#263445"/>
+</g>
+</svg>

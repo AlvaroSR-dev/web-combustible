@@ -1,0 +1,69 @@
+@import '@fontsource-variable/inter/index.css';
+@import '@fontsource-variable/manrope/index.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+    overflow-x: clip;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display text-navy;
+    letter-spacing: -0.015em;
+  }
+  /* Evita que imágenes con tamaño intrínseco ensanchen las columnas de las rejillas */
+  .grid > * { min-width: 0; }
+  :focus-visible {
+    outline: 3px solid #2a7dbf;
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg px-6 py-3 text-[0.95rem] font-semibold transition duration-200 ease-out;
+  }
+  .btn-primary { @apply btn bg-accent-dark text-white shadow-sm hover:-translate-y-0.5 hover:bg-[#00653F] hover:shadow-lift; }
+  .btn-blue { @apply btn bg-brand text-white shadow-sm hover:-translate-y-0.5 hover:bg-navy hover:shadow-lift; }
+  .btn-outline { @apply btn border border-navy/20 bg-white text-navy hover:border-brand hover:text-brand; }
+  .btn-ghost-light { @apply btn border border-white/40 text-white hover:bg-white hover:text-navy; }
+
+  .eyebrow { @apply mb-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-brand; }
+  .eyebrow::before { content: ''; @apply h-[2px] w-6 rounded bg-accent; }
+  .eyebrow-light { @apply eyebrow text-sky-200; }
+
+  .section { @apply py-16 md:py-24; }
+  .h2 { @apply text-3xl font-extrabold leading-tight md:text-[2.5rem]; }
+  .lead { @apply text-lg leading-relaxed text-ink-soft; }
+
+  .card { @apply rounded-xl2 border border-navy/[0.06] bg-white shadow-card; }
+
+  .prose-fiel p { @apply mb-4 leading-relaxed text-ink-soft; }
+  .prose-fiel h2 { @apply mb-4 mt-10 text-2xl font-extrabold md:text-3xl; }
+  .prose-fiel h3 { @apply mb-3 mt-8 text-xl font-bold; }
+  .prose-fiel ul { @apply mb-6 space-y-2; }
+  .prose-fiel ul li { @apply relative pl-7 text-ink-soft; }
+  .prose-fiel ul li::before { content: ''; @apply absolute left-1 top-[0.6em] h-2 w-2 rounded-full bg-accent; }
+  .prose-fiel a { @apply font-semibold text-brand underline-offset-2 hover:underline; }
+
+  .field-label { @apply mb-1.5 block text-sm font-semibold text-navy; }
+  .field { @apply block w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-ink placeholder:text-slate-400 transition focus:border-brand focus:outline-none focus:ring-4 focus:ring-brand/15; }
+  .field[aria-invalid='true'] { @apply border-red-500 focus:ring-red-500/15; }
+  .field-error { @apply mt-1.5 text-sm font-medium text-red-600; }
+}
+
+/* Revelado suave al hacer scroll (solo si hay JS: la clase la añade Reveal) */
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
+.reveal.is-visible { opacity: 1; transform: none; }

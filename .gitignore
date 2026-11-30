@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+.env
+.env.local
+test-results
+playwright-report
+*.tsbuildinfo
+tests/.mailbox
+out
+src/api.parked
