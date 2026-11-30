@@ -7,12 +7,13 @@ import { dirname, join } from 'node:path';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const hero = readFileSync(join(root, 'public/images/hero-camion-cisterna.svg'), 'utf8');
-const logo = readFileSync(join(root, 'public/logo.svg'), 'utf8');
-const html = `<!doctype html><html><body style="margin:0;width:1200px;height:630px;background:radial-gradient(ellipse at top right,#2A7DBF55,transparent 60%),#12365B;font-family:Arial,Helvetica,sans-serif;color:#fff;position:relative;overflow:hidden">
-<div style="position:absolute;left:70px;top:64px;display:flex;align-items:center;gap:18px"><div style="width:72px;height:72px">${logo}</div>
-<div><div style="font-size:18px;letter-spacing:5px;color:#9cc8ee;font-weight:700">COMBUSTIBLES</div><div style="font-size:42px;font-weight:900;line-height:1">FIEL</div></div></div>
-<div style="position:absolute;left:70px;top:200px;width:560px"><div style="font-size:54px;font-weight:900;line-height:1.08">Gasóleo a domicilio en Madrid y Castilla-La Mancha</div>
-<div style="margin-top:24px;font-size:24px;color:#cfe0f0">Distribuidor oficial BP OIL España · 916 165 576</div></div>
+const logo = `data:image/png;base64,${readFileSync(join(root, 'public/brand/logo-fiel-240.png')).toString('base64')}`;
+const bp = `data:image/png;base64,${readFileSync(join(root, 'public/brand/bp-distribuidor.png')).toString('base64')}`;
+const html = `<!doctype html><html><body style="margin:0;width:1200px;height:630px;background:radial-gradient(ellipse at top right,#3A755866,transparent 60%),#12365B;font-family:Arial,Helvetica,sans-serif;color:#fff;position:relative;overflow:hidden">
+<div style="position:absolute;left:70px;top:64px;display:flex;align-items:center;gap:18px"><img src="${logo}" style="height:80px">
+<div><div style="font-size:34px;font-weight:900;line-height:1.1">Combustibles Fiel</div><div style="font-size:18px;color:#B9DEC6;font-weight:700;margin-top:4px">Gasóleo a domicilio</div></div></div>
+<div style="position:absolute;left:70px;top:200px;width:620px"><div style="font-size:54px;font-weight:900;line-height:1.08">Gasóleo a domicilio en Madrid y Castilla-La Mancha</div>
+<div style="margin-top:28px;display:flex;align-items:center;gap:14px;font-size:22px;color:#dfece3"><img src="${bp}" style="height:44px">Distribuidor oficial de Productos BP · 916 165 576</div></div>
 <div style="position:absolute;right:-40px;bottom:40px;width:640px">${hero.replace('<svg ', '<svg style="width:100%;height:auto" ')}</div>
 <div style="position:absolute;left:0;right:0;bottom:0;height:10px;background:#009B65"></div></body></html>`;
 

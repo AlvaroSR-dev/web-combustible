@@ -88,7 +88,7 @@ export function CookieConsent() {
             <button type="button" className="btn-outline !px-3 text-sm" onClick={() => decide(defaultDenied)}>
               Rechazar
             </button>
-            <button type="button" className="btn-blue !px-3 text-sm" onClick={() => decide(choice)}>
+            <button type="button" className="btn-secondary !px-3 text-sm" onClick={() => decide(choice)}>
               Guardar
             </button>
             <button type="button" className="btn-primary !px-3 text-sm" onClick={() => decide(allGranted)}>

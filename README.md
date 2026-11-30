@@ -3,6 +3,7 @@
 Web multipágina de Combustibles Fiel, S.L.: distribución de gasóleo a domicilio en Madrid y Castilla-La Mancha.
 
 - **Stack:** Next.js 15 (App Router, páginas estáticas prerenderizadas) · React 19 · TypeScript · Tailwind CSS 3 · Lucide Icons · Nodemailer.
+- **Identidad:** logotipo original de Fiel y sello BP en `public/brand/`. Paleta en `tailwind.config.ts`: azul marino `#12365B` (principal), verde bosque `#3A7558` (secundario, `brand`) y verde `#009B65` (acento).
 - **Fuentes:** Inter y Manrope autoalojadas (`@fontsource-variable`), sin llamadas a Google Fonts.
 - **Contenido:** separado en `src/data/` (empresa, servicios, localidades). Los teléfonos, horarios y direcciones se cambian solo en `src/data/company.ts`.
 

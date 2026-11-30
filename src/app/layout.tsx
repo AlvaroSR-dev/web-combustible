@@ -14,7 +14,14 @@ export const metadata: Metadata = {
   description: company.description,
   applicationName: company.name,
   formatDetection: { telephone: false },
-  icons: { icon: asset('/logo.svg') },
+  icons: {
+    icon: [
+      { url: asset('/favicon.ico'), sizes: 'any' },
+      { url: asset('/favicon-32.png'), type: 'image/png', sizes: '32x32' },
+      { url: asset('/icon-192.png'), type: 'image/png', sizes: '192x192' },
+    ],
+    apple: asset('/apple-touch-icon.png'),
+  },
 };
 
 export const viewport: Viewport = { themeColor: '#12365B', width: 'device-width', initialScale: 1 };

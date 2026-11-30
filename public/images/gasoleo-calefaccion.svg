@@ -6,15 +6,15 @@
     <stop offset="1" stop-color="#9AA9B9" stop-opacity=".35"/>
   </linearGradient>
   <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#E3EEF8"/>
-    <stop offset="1" stop-color="#F1F7FC"/>
+    <stop offset="0" stop-color="#E2EFE6"/>
+    <stop offset="1" stop-color="#F1F7F3"/>
   </linearGradient>
 </defs>
   <rect width="800" height="500" fill="url(#skyG)"/>
   
-  <path d="M0 360 C 144 270, 280 320, 400 290 S 656 240, 800 300 V 500 H 0 Z" fill="#D6E5F3"/>
-  <path d="M0 390 C 200 340, 360 400, 560 360 S 720 350, 800 370 V 500 H 0 Z" fill="#C9DCEE"/>
-  <rect x="0" y="420" width="800" height="80" fill="#B8CCE0"/>
+  <path d="M0 360 C 144 270, 280 320, 400 290 S 656 240, 800 300 V 500 H 0 Z" fill="#D7E8DC"/>
+  <path d="M0 390 C 200 340, 360 400, 560 360 S 720 350, 800 370 V 500 H 0 Z" fill="#C8DDCE"/>
+  <rect x="0" y="420" width="800" height="80" fill="#B9D1C0"/>
   <g transform="translate(70 170)">
     <rect x="0" y="90" width="250" height="170" fill="#FFFFFF"/>
     <path d="M-20 100 L125 0 L270 100 Z" fill="#12365B"/>
@@ -22,7 +22,7 @@
     <path d="M195 10 q-14 -18 0 -36 q14 -18 0 -36" fill="none" stroke="#9AA9B9" stroke-width="6" stroke-linecap="round" opacity=".7"/>
     <rect x="30" y="130" width="60" height="55" rx="4" fill="#FFE6A3"/>
     <rect x="58" y="130" width="4" height="55" fill="#FFFFFF"/>
-    <rect x="150" y="160" width="60" height="100" rx="4" fill="#1767A5"/>
+    <rect x="150" y="160" width="60" height="100" rx="4" fill="#3A7558"/>
     <rect x="262" y="200" width="70" height="60" rx="10" fill="#009B65"/>
     <rect x="262" y="215" width="70" height="6" fill="#FFFFFF" opacity=".6"/>
   </g>
@@ -35,8 +35,8 @@
   <!-- cisterna -->
   <rect x="20" y="40" width="370" height="112" rx="56" fill="#FFFFFF"/>
   <rect x="20" y="40" width="370" height="112" rx="56" fill="url(#tankShade)"/>
-  <rect x="20" y="104" width="370" height="16" fill="#1767A5"/>
-  <rect x="20" y="120" width="370" height="5" fill="#009B65"/>
+  <rect x="20" y="104" width="370" height="16" fill="#3A7558"/>
+  <rect x="20" y="120" width="370" height="5" fill="#12365B"/>
   <rect x="70" y="30" width="60" height="12" rx="3" fill="#9AA9B9"/>
   <rect x="220" y="30" width="60" height="12" rx="3" fill="#9AA9B9"/>
   <rect x="40" y="26" width="330" height="5" rx="2.5" fill="#C9D3DE"/>
@@ -48,11 +48,11 @@
   <rect x="332" y="143" width="22" height="4" rx="2" fill="#12365B"/>
   <!-- cabina -->
   <path d="M402 60 h70 q14 0 22 12 l26 40 q6 9 6 20 v36 h-124 z" fill="#12365B"/>
-  <path d="M418 72 h50 q8 0 12 7 l20 32 h-82 z" fill="#E3EEF8" opacity=".95"/>
+  <path d="M418 72 h50 q8 0 12 7 l20 32 h-82 z" fill="#E2EFE6" opacity=".95"/>
   <path d="M424 76 l18 0 l-12 31 h-6 z" fill="#FFFFFF" opacity=".5"/>
-  <rect x="402" y="128" width="124" height="6" fill="#1767A5"/>
+  <rect x="402" y="128" width="124" height="6" fill="#3A7558"/>
   <rect x="512" y="140" width="16" height="10" rx="3" fill="#FFE6A3"/>
-  <rect x="460" y="118" width="16" height="4" rx="2" fill="#E3EEF8"/>
+  <rect x="460" y="118" width="16" height="4" rx="2" fill="#E2EFE6"/>
   <!-- ruedas -->
   
   <circle cx="80" cy="176" r="28" fill="#263445"/>

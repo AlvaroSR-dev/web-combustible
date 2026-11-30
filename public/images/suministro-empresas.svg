@@ -6,15 +6,15 @@
     <stop offset="1" stop-color="#9AA9B9" stop-opacity=".35"/>
   </linearGradient>
   <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#E3EEF8"/>
-    <stop offset="1" stop-color="#F1F7FC"/>
+    <stop offset="0" stop-color="#E2EFE6"/>
+    <stop offset="1" stop-color="#F1F7F3"/>
   </linearGradient>
 </defs>
   <rect width="800" height="500" fill="url(#skyG)"/>
   <rect x="0" y="400" width="800" height="100" fill="#C9D6E3"/>
   <g transform="translate(60 140)">
     <path d="M0 80 L120 20 L240 80 L360 20 L480 80 V 260 H 0 Z" fill="#12365B"/>
-    <rect x="30" y="130" width="420" height="16" fill="#1767A5"/>
+    <rect x="30" y="130" width="420" height="16" fill="#3A7558"/>
     <rect x="50" y="170" width="70" height="90" fill="#C9D3DE"/><rect x="50" y="170" width="70" height="8" fill="#9AA9B9"/><rect x="150" y="170" width="70" height="90" fill="#C9D3DE"/><rect x="150" y="170" width="70" height="8" fill="#9AA9B9"/><rect x="250" y="170" width="70" height="90" fill="#C9D3DE"/><rect x="250" y="170" width="70" height="8" fill="#9AA9B9"/><rect x="350" y="170" width="70" height="90" fill="#C9D3DE"/><rect x="350" y="170" width="70" height="8" fill="#9AA9B9"/>
     <rect x="400" y="-40" width="26" height="120" fill="#263445"/>
   </g>

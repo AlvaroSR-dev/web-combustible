@@ -23,8 +23,7 @@ No se pudieron descargar las fotos originales de la empresa (ver AUDITORIA.md). 
 4. Escribir un `alt` descriptivo y real (por ejemplo, "Camión cisterna de Combustibles Fiel descargando gasóleo en Brunete").
 5. Ejecutar `node scripts/generate-og.mjs` si se quiere regenerar la imagen para redes sociales.
 
-## Logotipo
+## Logotipos
 
-`src/components/Logo.tsx` y `public/logo.svg` son un logotipo tipográfico provisional. Hay que sustituirlos por el logotipo oficial en SVG.
-
-**No se usa el logotipo de BP**, porque no hay autorización ni recurso oficial. Si BP lo facilita, se puede añadir en la sección "Distribuidor oficial" de la página de inicio y en `/producto/colaboracion-bp-oil-espana`.
+- **Combustibles Fiel:** logotipo original (óvalo verde) en `public/brand/logo-fiel-480.png` / `-240.png` (+ WebP). Favicon e iconos: `public/favicon.ico`, `favicon-32.png`, `icon-192.png`, `icon-512.png` y `apple-touch-icon.png`. Si se consigue en SVG, basta con cambiar la ruta en `src/components/Logo.tsx`.
+- **BP:** sello "Distribuidor oficial de Productos BP" facilitado por la empresa, en `public/brand/bp-distribuidor.png`. Aparece en la barra superior, el hero, la sección BP, la página `/producto/colaboracion-bp-oil-espana` y el pie. Su resolución es baja: conviene sustituirlo por el archivo oficial de BP.

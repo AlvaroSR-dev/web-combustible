@@ -14,6 +14,7 @@ import {
   Users,
 } from 'lucide-react';
 import { ServiceCard } from '@/components/ServiceCard';
+import { BpSeal } from '@/components/Logo';
 import { Reveal } from '@/components/Reveal';
 import { CoverageMap } from '@/components/CoverageMap';
 import { CtaBand } from '@/components/CtaBand';
@@ -57,15 +58,15 @@ export default function HomePage() {
     <>
       {/* HERO */}
       <section className="relative overflow-hidden bg-navy text-white">
-        <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(42,125,191,.45),transparent_55%)]" />
+        <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(58,117,88,.42),transparent_55%)]" />
         <div aria-hidden="true" className="absolute inset-0 opacity-[0.05] [background-image:linear-gradient(#fff_1px,transparent_1px),linear-gradient(90deg,#fff_1px,transparent_1px)] [background-size:56px_56px]" />
         <div className="container relative grid items-center gap-10 pb-10 pt-12 md:pt-16 lg:grid-cols-[1.05fr_1fr] lg:pb-16 lg:pt-20">
           <div className="animate-fade-up">
-            <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-sm font-semibold text-white/90">
-              <BadgeCheck className="h-4 w-4 text-accent" aria-hidden="true" /> Distribuidor oficial BP OIL España
-            </p>
+            <div className="inline-flex rounded-2xl border border-white/15 bg-white/5 px-4 py-2.5">
+              <BpSeal size="sm" light />
+            </div>
             <h1 className="mt-6 text-[2.4rem] font-extrabold leading-[1.05] text-white sm:text-5xl lg:text-[3.6rem]">
-              Su gasóleo a domicilio, <span className="text-sky-300">siempre en buenas manos</span>
+              Su gasóleo a domicilio, <span className="text-leaf-300">siempre en buenas manos</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/80 md:text-xl">
               Distribución de gasóleo para particulares, empresas y profesionales en Madrid y Castilla-La Mancha. Calidad, experiencia y
@@ -184,7 +185,7 @@ export default function HomePage() {
             <div aria-hidden="true" className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-accent/10" />
             <div className="relative grid gap-10 lg:grid-cols-[1.2fr_1fr] lg:items-center">
               <div>
-                <p className="eyebrow">Distribuidor oficial</p>
+                <BpSeal size="lg" className="mb-6" />
                 <h2 id="bp-title" className="h2">
                   Distribuidor oficial de BP OIL España
                 </h2>
@@ -192,7 +193,7 @@ export default function HomePage() {
                   Formamos parte de la red de distribuidores oficiales de BP OIL España. Así podemos ofrecer en nuestra zona un mejor servicio y
                   nuevos productos.
                 </p>
-                <Link href="/producto/colaboracion-bp-oil-espana" className="btn-blue mt-8">
+                <Link href="/producto/colaboracion-bp-oil-espana" className="btn-secondary mt-8">
                   Más sobre la colaboración con BP <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               </div>

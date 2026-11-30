@@ -6,8 +6,8 @@
     <stop offset="1" stop-color="#9AA9B9" stop-opacity=".35"/>
   </linearGradient>
   <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#E3EEF8"/>
-    <stop offset="1" stop-color="#F1F7FC"/>
+    <stop offset="0" stop-color="#E2EFE6"/>
+    <stop offset="1" stop-color="#F1F7F3"/>
   </linearGradient>
 </defs>
   <rect width="800" height="500" fill="url(#skyG)"/>
@@ -19,7 +19,7 @@
     <ellipse cx="160" cy="205" rx="190" ry="10" fill="#0B243E" opacity=".15"/>
     <rect x="60" y="90" width="210" height="60" rx="10" fill="#009B65"/>
     <path d="M150 90 V 20 h90 q12 0 14 12 l10 58 z" fill="#009B65"/>
-    <path d="M162 32 h70 l8 50 h-78 z" fill="#E3EEF8"/>
+    <path d="M162 32 h70 l8 50 h-78 z" fill="#E2EFE6"/>
     <rect x="40" y="70" width="14" height="40" rx="4" fill="#263445"/>
     <rect x="44" y="40" width="6" height="34" fill="#263445"/>
     <circle cx="250" cy="150" r="56" fill="#263445"/><circle cx="250" cy="150" r="28" fill="#F2C14E"/><circle cx="250" cy="150" r="9" fill="#263445"/>

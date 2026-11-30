@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { ChevronDown, Clock, Mail, Menu, Phone, X } from 'lucide-react';
-import { Logo } from './Logo';
+import { BpSeal, Logo } from './Logo';
 import { company, mainNav } from '@/data/company';
 import { services } from '@/data/services';
 import { localities } from '@/data/localities';
@@ -64,7 +64,7 @@ export function Header() {
               <Mail className="h-3.5 w-3.5 text-accent" aria-hidden="true" />
               {company.email}
             </a>
-            <span className="text-white/60">Distribuidor oficial BP OIL España</span>
+            <BpSeal size="xs" light inline />
           </div>
         </div>
       </div>
@@ -193,7 +193,7 @@ export function Header() {
             })}
           </ul>
           <div className="mt-6 grid gap-3">
-            <a href={company.phone.href} className="btn-blue">
+            <a href={company.phone.href} className="btn-secondary">
               <Phone className="h-5 w-5" aria-hidden="true" /> Llamar al {company.phone.display}
             </a>
             <Link href="/contacto#formulario" className="btn-primary">

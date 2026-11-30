@@ -9,7 +9,7 @@ const out = join(dirname(fileURLToPath(import.meta.url)), '..', 'public', 'image
 mkdirSync(out, { recursive: true });
 
 const C = {
-  navy: '#12365B', navy9: '#0B243E', blue: '#1767A5', blue5: '#2A7DBF', sky: '#E3EEF8', sky2: '#F1F7FC',
+  navy: '#12365B', navy9: '#0B243E', blue: '#3A7558', blue5: '#5E9A7B', sky: '#E2EFE6', sky2: '#F1F7F3',
   mist: '#F4F6F8', ink: '#263445', green: '#009B65', greenSoft: '#BFE6D6', white: '#FFFFFF', steel: '#C9D3DE', steel2: '#9AA9B9',
 };
 
@@ -23,7 +23,7 @@ const tanker = (x, y, s = 1, label = true) => `
   <rect x="20" y="40" width="370" height="112" rx="56" fill="${C.white}"/>
   <rect x="20" y="40" width="370" height="112" rx="56" fill="url(#tankShade)"/>
   <rect x="20" y="104" width="370" height="16" fill="${C.blue}"/>
-  <rect x="20" y="120" width="370" height="5" fill="${C.green}"/>
+  <rect x="20" y="120" width="370" height="5" fill="${C.navy}"/>
   <rect x="70" y="30" width="60" height="12" rx="3" fill="${C.steel2}"/>
   <rect x="220" y="30" width="60" height="12" rx="3" fill="${C.steel2}"/>
   <rect x="40" y="26" width="330" height="5" rx="2.5" fill="${C.steel}"/>
@@ -101,8 +101,8 @@ writeFileSync(join(out, 'hero-camion-cisterna.svg'), `<svg xmlns="http://www.w3.
 // 2. Calefacción: casa con chimenea y camión llenando el depósito.
 writeFileSync(join(out, 'gasoleo-calefaccion.svg'), svg(800, 500, `
   <rect width="800" height="500" fill="url(#skyG)"/>
-  ${hills(800, 500, 360, '#D6E5F3', '#C9DCEE')}
-  <rect x="0" y="420" width="800" height="80" fill="#B8CCE0"/>
+  ${hills(800, 500, 360, '#D7E8DC', '#C8DDCE')}
+  <rect x="0" y="420" width="800" height="80" fill="#B9D1C0"/>
   <g transform="translate(70 170)">
     <rect x="0" y="90" width="250" height="170" fill="${C.white}"/>
     <path d="M-20 100 L125 0 L270 100 Z" fill="${C.navy}"/>
@@ -197,7 +197,7 @@ writeFileSync(join(out, 'lena-pellets.svg'), svg(800, 500, `
 // 7. Flota: dos camiones (pequeño y grande) para comunicar el rango de capacidades.
 writeFileSync(join(out, 'flota-cisternas.svg'), svg(1000, 520, `
   <rect width="1000" height="520" fill="url(#skyG)"/>
-  ${hills(1000, 520, 340, '#D6E5F3', '#C9DCEE')}
+  ${hills(1000, 520, 340, '#D7E8DC', '#C8DDCE')}
   ${road(1000, 420)}
   ${tanker(40, 230, 0.62)}
   ${tanker(410, 150, 1.0)}

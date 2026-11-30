@@ -105,10 +105,10 @@ Las redirecciones de las rutas `.html` están en `next.config.mjs`. Si `combusti
 
 | Recurso | Estado |
 |---|---|
-| Logotipo original | **Pendiente.** No se pudo descargar. Se ha creado un logotipo tipográfico provisional (`src/components/Logo.tsx`) para sustituir por el oficial |
+| Logotipo original | **Incorporado** (lo facilitó la empresa el 30/11/2026). Archivos en `public/brand/` (PNG y WebP), favicon e iconos en `public/`. Se ha rellenado de blanco el interior del óvalo, porque en el PNG las letras eran transparentes |
 | Fotos de camiones y flota | **Pendientes.** Se usan ilustraciones vectoriales creadas para el proyecto (`public/images/*.svg`) |
 | Fotos de instalaciones | Pendientes |
-| Logotipo bp | **No se usa**, porque no hay autorización ni recurso oficial |
+| Logotipo bp | **Incorporado** el sello "Distribuidor oficial de Productos BP" que facilitó la empresa (`public/brand/bp-distribuidor.png`). Es de baja resolución (95×59 px): conviene pedir a BP el archivo oficial en vectorial |
 | Imágenes de Agrupación Gasoil | No se usan |
 
 Cómo sustituir las ilustraciones: ver `docs/IMAGENES.md`.
@@ -125,7 +125,7 @@ Con acceso a la web original, lo primero es comparar los textos de `src/data/*.t
 
 ## 9. Pendiente de validar por la empresa antes de publicar
 
-1. **Logotipo y fotografías reales** (ver `docs/IMAGENES.md`).
+1. **Fotografías reales** (ver `docs/IMAGENES.md`) y logotipos en vectorial (SVG) si existen.
 2. **Datos registrales** (Registro Mercantil: tomo, folio, hoja) para completar el aviso legal (LSSI art. 10).
 3. **Horario de tarde**: se publica 16:00–19:00 (web .es y Apple Maps); qdq indica 15:00–18:00.
 4. **Dirección exacta de la estación de Villarrobledo**: C/ Arquímedes 62 (geoportal del Ministerio) frente a "Av. Arquímedes 1" (Páginas Amarillas). También su horario, para publicarlo.

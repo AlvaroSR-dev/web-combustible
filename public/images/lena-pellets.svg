@@ -6,8 +6,8 @@
     <stop offset="1" stop-color="#9AA9B9" stop-opacity=".35"/>
   </linearGradient>
   <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#E3EEF8"/>
-    <stop offset="1" stop-color="#F1F7FC"/>
+    <stop offset="0" stop-color="#E2EFE6"/>
+    <stop offset="1" stop-color="#F1F7F3"/>
   </linearGradient>
 </defs>
   <rect width="800" height="500" fill="#F6F1EA"/>

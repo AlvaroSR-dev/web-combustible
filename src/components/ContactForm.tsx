@@ -60,7 +60,7 @@ export function ContactForm({ defaultLocality = '', defaultSupply = '' }: { defa
           necesita, y le daremos precio y fecha de entrega.
         </p>
         <div className="flex flex-col gap-3 sm:flex-row">
-          <a href={company.phone.href} className="btn-blue">
+          <a href={company.phone.href} className="btn-secondary">
             Llamar al {company.phone.display}
           </a>
           <a

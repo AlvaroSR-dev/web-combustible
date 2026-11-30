@@ -57,7 +57,7 @@ function project(v: View) {
 const style = {
   base: { r: 11, fill: '#009B65' },
   station: { r: 10, fill: '#009B65' },
-  town: { r: 8, fill: '#1767A5' },
+  town: { r: 8, fill: '#3A7558' },
   capital: { r: 6, fill: '#12365B' },
 };
 
@@ -86,15 +86,15 @@ export function CoverageMap() {
           </button>
         ))}
       </div>
-      <div className="relative bg-[#EAF2F9]">
+      <div className="relative bg-[#EEF5F0]">
         <svg viewBox={`0 0 ${v.w} ${h}`} className="block h-auto w-full" role="img" aria-labelledby={`map-cap-${v.id}`}>
           <defs>
             <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
               <path d="M32 0H0V32" fill="none" stroke="#12365B" strokeOpacity=".06" />
             </pattern>
             <radialGradient id="area">
-              <stop offset="0" stopColor="#1767A5" stopOpacity=".28" />
-              <stop offset="1" stopColor="#1767A5" stopOpacity="0" />
+              <stop offset="0" stopColor="#3A7558" stopOpacity=".28" />
+              <stop offset="1" stopColor="#3A7558" stopOpacity="0" />
             </radialGradient>
           </defs>
           <rect width={v.w} height={h} fill="url(#grid)" />
@@ -111,7 +111,7 @@ export function CoverageMap() {
             .filter((p) => p.kind !== 'base')
             .map((p) => {
               const [x, y] = xy(p);
-              return <line key={`l-${p.name}`} x1={bx} y1={by} x2={x} y2={y} stroke="#1767A5" strokeOpacity=".25" strokeDasharray="4 5" />;
+              return <line key={`l-${p.name}`} x1={bx} y1={by} x2={x} y2={y} stroke="#3A7558" strokeOpacity=".25" strokeDasharray="4 5" />;
             })}
           {v.points.map((p) => {
             const [x, y] = xy(p);
@@ -129,9 +129,9 @@ export function CoverageMap() {
                   textAnchor={anchor}
                   fontSize={p.kind === 'capital' ? 13 : 14}
                   fontWeight={p.kind === 'capital' ? 600 : 700}
-                  fill={on ? '#1767A5' : '#12365B'}
+                  fill={on ? '#3A7558' : '#12365B'}
                   paintOrder="stroke"
-                  stroke="#EAF2F9"
+                  stroke="#EEF5F0"
                   strokeWidth="4"
                   fontFamily="Inter Variable, system-ui, sans-serif"
                 >

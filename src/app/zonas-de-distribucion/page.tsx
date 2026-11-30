@@ -101,7 +101,7 @@ export default function ZonasPage() {
                 </li>
               ))}
             </ul>
-            <Link href="/gasoleo-a-domicilio-albacete" className="btn-blue mt-8">
+            <Link href="/gasoleo-a-domicilio-albacete" className="btn-secondary mt-8">
               Gasóleo en Albacete <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>

@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Clock, Mail, MapPin, Phone } from 'lucide-react';
-import { Logo } from './Logo';
+import { BpSeal, Logo } from './Logo';
 import { FacebookIcon } from './icons';
 import { CookieSettingsButton } from './CookieSettingsButton';
 import { company, locations, mainNav } from '@/data/company';
@@ -29,6 +29,9 @@ export function Footer() {
           >
             <FacebookIcon className="h-4 w-4" /> Síguenos en Facebook
           </a>
+          <div className="mt-6">
+            <BpSeal light />
+          </div>
         </div>
 
         <nav aria-label="Navegación del pie" className="lg:col-span-2">

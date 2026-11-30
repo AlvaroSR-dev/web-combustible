@@ -10,7 +10,7 @@ export default function NotFound() {
       <h1 className="mt-4 text-3xl font-extrabold">No encontramos esta página</h1>
       <p className="mt-4 max-w-md text-ink-soft">Puede que la dirección haya cambiado. Vuelva al inicio o llámenos al {company.phone.display}.</p>
       <div className="mt-8 flex flex-wrap justify-center gap-3">
-        <Link href="/" className="btn-blue">
+        <Link href="/" className="btn-secondary">
           Ir al inicio
         </Link>
         <Link href="/contacto" className="btn-outline">

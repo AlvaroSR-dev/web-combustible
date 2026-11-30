@@ -7,7 +7,8 @@ const config: Config = {
     extend: {
       colors: {
         navy: { DEFAULT: '#12365B', 900: '#0B243E', 800: '#12365B', 700: '#1A4673' },
-        brand: { DEFAULT: '#1767A5', 600: '#1767A5', 500: '#2A7DBF', 100: '#E3EEF8', 50: '#F1F7FC' },
+        brand: { DEFAULT: '#3A7558', 600: '#3A7558', 500: '#4E8A6C', 100: '#E2EFE6', 50: '#F1F7F3' },
+        leaf: { 200: '#B9DEC6', 300: '#9BD3B0' },
         ink: { DEFAULT: '#263445', soft: '#4A5869', mute: '#5F6C7B' },
         mist: '#F4F6F8',
         accent: { DEFAULT: '#009B65', dark: '#007A50', soft: '#E3F5EE' },

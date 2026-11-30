@@ -49,7 +49,7 @@ export default function Page() {
       <h2>Cómo gestionar sus preferencias</h2>
       <p>Puede aceptar, rechazar o configurar las cookies opcionales en cualquier momento:</p>
       <p>
-        <CookieSettingsButton className="btn-blue" />
+        <CookieSettingsButton className="btn-secondary" />
       </p>
       <p>También puede borrar o bloquear las cookies desde la configuración de su navegador.</p>
     </LegalPage>

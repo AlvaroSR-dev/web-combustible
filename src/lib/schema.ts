@@ -25,7 +25,7 @@ export function organizationSchema() {
       taxID: company.cif,
       description: company.description,
       url: SITE_URL,
-      logo: `${SITE_URL}/logo.svg`,
+      logo: `${SITE_URL}/brand/logo-fiel-480.png`,
       image: `${SITE_URL}/og-image.png`,
       email: company.email,
       telephone: company.phone.e164,

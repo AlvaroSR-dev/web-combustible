@@ -17,7 +17,7 @@ export function ContentWithAside({ children, links = [], linksTitle = 'También 
             <p className="mt-2 text-sm text-white/80">Lunes a viernes, de 09:00 a 14:00 y de 16:00 a 19:00.</p>
           </div>
           <div className="grid gap-3 p-6">
-            <a href={company.phone.href} className="btn-blue">
+            <a href={company.phone.href} className="btn-secondary">
               <Phone className="h-5 w-5" aria-hidden="true" /> {company.phone.display}
             </a>
             <Link href="/contacto#formulario" className="btn-primary">

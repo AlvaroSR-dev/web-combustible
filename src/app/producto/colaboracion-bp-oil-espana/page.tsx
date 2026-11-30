@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { BadgeCheck } from 'lucide-react';
 import { PageHero } from '@/layouts/PageHero';
+import { BpSeal } from '@/components/Logo';
 import { ContentWithAside } from '@/layouts/ContentWithAside';
 import { CtaBand } from '@/components/CtaBand';
 import { buildMetadata } from '@/lib/seo';
@@ -24,7 +25,11 @@ export default function BpPage() {
           { label: 'Servicios', href: '/servicios' },
           { label: 'Distribuidor oficial BP', href: '/producto/colaboracion-bp-oil-espana' },
         ]}
-      />
+      >
+        <div className="mt-8 inline-flex rounded-2xl bg-white px-5 py-3">
+          <BpSeal size="lg" />
+        </div>
+      </PageHero>
       <ContentWithAside
         links={[
           { href: '/productos', label: 'Nuestros productos' },

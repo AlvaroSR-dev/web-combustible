@@ -34,7 +34,7 @@ export function MapEmbed({ query, title }: { query: string; title: string }) {
       <div className="flex flex-wrap justify-center gap-2">
         <button
           type="button"
-          className="btn-blue !min-h-[44px] !px-4 text-sm"
+          className="btn-secondary !min-h-[44px] !px-4 text-sm"
           onClick={() => saveConsent({ ...(readConsent() ?? { necessary: true, preferences: false, analytics: false, marketing: false }), necessary: true, thirdParty: true })}
         >
           Aceptar y ver mapa

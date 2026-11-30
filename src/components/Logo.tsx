@@ -1,26 +1,66 @@
-// Logotipo tipográfico provisional. Sustituir por el logotipo oficial de Combustibles Fiel
-// cuando se disponga del archivo (ver docs/AUDITORIA.md, apartado 7).
+import Image from 'next/image';
+import { asset } from '@/data/company';
 
-export function LogoMark({ className = 'h-10 w-10' }: { className?: string }) {
+// Logotipo original de Combustibles Fiel (óvalo verde), facilitado por la empresa.
+// Archivos en public/brand/ (PNG y WebP a 240 y 480 px de ancho).
+const RATIO = 827 / 448;
+
+export function LogoMark({ height = 44, className = '' }: { height?: number; className?: string }) {
   return (
-    <svg viewBox="0 0 48 48" className={className} aria-hidden="true">
-      <rect width="48" height="48" rx="12" fill="#12365B" />
-      <path d="M24 9c-6 8-11 14.2-11 20.2C13 35.3 17.9 40 24 40s11-4.7 11-10.8C35 23.2 30 17 24 9z" fill="#1767A5" />
-      <path d="M24 9c-6 8-11 14.2-11 20.2C13 35.3 17.9 40 24 40" fill="none" stroke="#fff" strokeWidth="2.6" strokeLinecap="round" />
-      <path d="M19 31.5c1 2.6 3 4 5.6 4.3" fill="none" stroke="#009B65" strokeWidth="2.6" strokeLinecap="round" />
-    </svg>
+    <Image
+      src={asset('/brand/logo-fiel-480.png')}
+      alt=""
+      width={Math.round(height * RATIO)}
+      height={height}
+      priority
+      className={`shrink-0 ${className}`}
+      style={{ height, width: 'auto' }}
+    />
   );
 }
 
-export function Logo({ light = false }: { light?: boolean }) {
+export function Logo({ light = false, compact = false }: { light?: boolean; compact?: boolean }) {
   return (
-    <span className="flex items-center gap-2.5">
-      <LogoMark />
-      <span className="flex flex-col leading-none">
-        <span className={`font-display text-[0.68rem] font-bold uppercase tracking-[0.22em] ${light ? 'text-sky-200' : 'text-brand'}`}>
-          Combustibles
+    <span className="flex items-center gap-3">
+      <LogoMark height={compact ? 40 : 46} />
+      <span className="flex flex-col leading-tight">
+        <span className={`font-display text-[1.05rem] font-extrabold tracking-tight ${light ? 'text-white' : 'text-navy'}`}>
+          Combustibles Fiel
         </span>
-        <span className={`font-display text-2xl font-extrabold tracking-tight ${light ? 'text-white' : 'text-navy'}`}>FIEL</span>
+        <span className={`text-[0.72rem] font-semibold ${light ? 'text-leaf-200' : 'text-brand'}`}>Gasóleo a domicilio</span>
+      </span>
+    </span>
+  );
+}
+
+/** Marca BP facilitada por la empresa ("Distribuidor oficial de Productos BP"). */
+export function BpSeal({
+  size = 'md',
+  light = false,
+  inline = false,
+  className = '',
+}: {
+  size?: 'xs' | 'sm' | 'md' | 'lg';
+  light?: boolean;
+  inline?: boolean;
+  className?: string;
+}) {
+  const h = size === 'xs' ? 22 : size === 'sm' ? 26 : size === 'lg' ? 56 : 38;
+  if (inline) {
+    return (
+      <span className={`inline-flex items-center gap-2 ${className}`}>
+        <Image src={asset('/brand/bp-distribuidor.png')} alt="Logotipo de BP" width={Math.round((h * 95) / 59)} height={h} style={{ height: h, width: 'auto' }} />
+        <span className={light ? 'text-white/70' : 'text-ink-soft'}>Distribuidor oficial de Productos BP</span>
+      </span>
+    );
+  }
+  return (
+    <span className={`inline-flex items-center gap-3 ${className}`}>
+      <Image src={asset('/brand/bp-distribuidor.png')} alt="Logotipo de BP" width={Math.round((h * 95) / 59)} height={h} style={{ height: h, width: 'auto' }} />
+      <span className={`leading-tight ${size === 'sm' ? 'text-xs' : 'text-sm'} font-semibold ${light ? 'text-white/85' : 'text-ink-soft'}`}>
+        Distribuidor oficial
+        <br />
+        de Productos BP
       </span>
     </span>
   );
